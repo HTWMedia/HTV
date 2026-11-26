@@ -205,23 +205,6 @@ flutter build apk --release --split-per-abi
 App 版本：v6.0.6
 ```
 
-## 支持作者
-
-HTV 播放器本身免费、无广告、免登录。内置源的日常维护需要成本，因此**完整内置源需赞助开通**；
-不打算使用内置源时，也可以在「设置 → 自定义直播源」填入自己的订阅源，完全不产生费用。
-
-如果它确实节省了你的时间，欢迎**自愿赞助**，金额随意：
-
-<p>
-<img src="https://img2024.cnblogs.com/blog/33211/202405/33211-20240511115250248-1117416631.jpg" style="width: 300px; height: 300px;"/>
-<img src="https://img2024.cnblogs.com/blog/33211/202405/33211-20240511115429872-844027794.jpg" style="width: 300px; height: 300px;"/>
-</p>
-
-> 赞助用于支持项目维护，开通内置源属于对应的回馈权益；播放器本身的免费使用不因此改变。
-
-**需要定制服务？** 私有直播源搭建、企业内部频道接入、播放器内核定制等属于有实际交付的技术服务，
-欢迎在 [Discussions](https://github.com/HTWMedia/HTV/discussions) 或 QQ 群联系作者。
-
 ## 致谢
 
 [my_tv](https://github.com/yaoxieyoulei/my_tv "my_tv")
